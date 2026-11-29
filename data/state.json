@@ -1,5 +1,5 @@
 {
- "lastKind": "guide",
+ "lastKind": "news",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -73,14 +73,10 @@
   "생애최초주택구입취득세감면",
   "주택도시보증공사기업보증",
   "저축성보험",
-  "종신보험"
+  "종신보험",
+  "분양가"
  ],
  "queue": [
-  {
-   "topic": "분양가",
-   "category": "부동산",
-   "from": "2026-11-20-104239-realestate-news"
-  },
   {
    "topic": "정비사업 통합심의위원회",
    "category": "부동산",
@@ -650,6 +646,26 @@
    "topic": "재산세",
    "category": "부동산",
    "from": "2026-11-29-172328-realestate-news"
+  },
+  {
+   "topic": "실손보험",
+   "category": "보험",
+   "from": "2026-11-30-insurance"
+  },
+  {
+   "topic": "의료자문",
+   "category": "보험",
+   "from": "2026-11-30-081818-insurance-news"
+  },
+  {
+   "topic": "부지급률",
+   "category": "보험",
+   "from": "2026-11-30-081818-insurance-news"
+  },
+  {
+   "topic": "총부채원리금상환비율",
+   "category": "부동산",
+   "from": "2026-11-30-081855-realestate-news"
   }
  ]
 }
