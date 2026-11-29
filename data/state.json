@@ -70,24 +70,12 @@
   "광역급행철도",
   "국가고객만족도",
   "손해보험",
-  "생애최초주택구입취득세감면"
+  "생애최초주택구입취득세감면",
+  "주택도시보증공사기업보증",
+  "저축성보험",
+  "종신보험"
  ],
  "queue": [
-  {
-   "topic": "주택도시보증공사 기업보증",
-   "category": "부동산",
-   "from": "2026-11-20-realestate"
-  },
-  {
-   "topic": "저축성보험",
-   "category": "보험",
-   "from": "2026-11-20-insurance"
-  },
-  {
-   "topic": "종신보험",
-   "category": "보험",
-   "from": "2026-11-20-insurance"
-  },
   {
    "topic": "분양가",
    "category": "부동산",
@@ -637,6 +625,31 @@
    "topic": "중도상환수수료",
    "category": "부동산",
    "from": "2026-11-29-094709-realestate-news"
+  },
+  {
+   "topic": "토지거래허가구역",
+   "category": "부동산",
+   "from": "2026-11-29-172219-realestate-news"
+  },
+  {
+   "topic": "전월세 품귀",
+   "category": "부동산",
+   "from": "2026-11-29-172219-realestate-news"
+  },
+  {
+   "topic": "미니신도시",
+   "category": "부동산",
+   "from": "2026-11-29-172253-realestate-news"
+  },
+  {
+   "topic": "조경 시공능력",
+   "category": "부동산",
+   "from": "2026-11-29-172253-realestate-news"
+  },
+  {
+   "topic": "재산세",
+   "category": "부동산",
+   "from": "2026-11-29-172328-realestate-news"
   }
  ]
 }
