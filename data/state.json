@@ -1,5 +1,5 @@
 {
- "lastKind": "news",
+ "lastKind": "guide",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -77,19 +77,11 @@
   "분양가",
   "정비사업통합심의위원회",
   "연금전환",
-  "든든전세주택"
+  "든든전세주택",
+  "청약가점제",
+  "추첨제"
  ],
  "queue": [
-  {
-   "topic": "청약 가점제",
-   "category": "부동산",
-   "from": "2026-11-20-184621-realestate-news"
-  },
-  {
-   "topic": "추첨제",
-   "category": "부동산",
-   "from": "2026-11-20-184621-realestate-news"
-  },
   {
    "topic": "주택청약종합저축",
    "category": "부동산",
@@ -684,6 +676,26 @@
    "topic": "사이버보험",
    "category": "보험",
    "from": "2026-11-30-132812-insurance-news"
+  },
+  {
+   "topic": "청년안심주택",
+   "category": "부동산",
+   "from": "2026-12-01-realestate"
+  },
+  {
+   "topic": "공공지원민간임대주택",
+   "category": "부동산",
+   "from": "2026-12-01-realestate"
+  },
+  {
+   "topic": "민간임대주택",
+   "category": "부동산",
+   "from": "2026-12-01-154256-realestate-news"
+  },
+  {
+   "topic": "기준금리",
+   "category": "부동산",
+   "from": "2026-12-01-154402-realestate-news"
   }
  ]
 }
