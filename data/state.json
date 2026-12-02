@@ -79,19 +79,11 @@
   "연금전환",
   "든든전세주택",
   "청약가점제",
-  "추첨제"
+  "추첨제",
+  "주택청약종합저축",
+  "전월세안심신탁"
  ],
  "queue": [
-  {
-   "topic": "주택청약종합저축",
-   "category": "부동산",
-   "from": "2026-11-20-184621-realestate-news"
-  },
-  {
-   "topic": "전월세 안심신탁",
-   "category": "부동산",
-   "from": "2026-11-20-184707-realestate-news"
-  },
   {
    "topic": "자산신탁",
    "category": "부동산",
@@ -696,6 +688,36 @@
    "topic": "기준금리",
    "category": "부동산",
    "from": "2026-12-01-154402-realestate-news"
+  },
+  {
+   "topic": "장기일반민간임대주택",
+   "category": "부동산",
+   "from": "2026-12-02-realestate"
+  },
+  {
+   "topic": "개인정보 유출",
+   "category": "보험",
+   "from": "2026-12-02-insurance"
+  },
+  {
+   "topic": "분양전환",
+   "category": "부동산",
+   "from": "2026-12-02-130523-realestate-news"
+  },
+  {
+   "topic": "임대보증금",
+   "category": "부동산",
+   "from": "2026-12-02-130523-realestate-news"
+  },
+  {
+   "topic": "특별약관",
+   "category": "보험",
+   "from": "2026-12-02-130603-insurance-news"
+  },
+  {
+   "topic": "과실비율",
+   "category": "보험",
+   "from": "2026-12-02-130603-insurance-news"
   }
  ]
 }
