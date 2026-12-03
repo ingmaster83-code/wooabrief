@@ -81,19 +81,11 @@
   "청약가점제",
   "추첨제",
   "주택청약종합저축",
-  "전월세안심신탁"
+  "전월세안심신탁",
+  "자산신탁",
+  "공시가격현실화율"
  ],
  "queue": [
-  {
-   "topic": "자산신탁",
-   "category": "부동산",
-   "from": "2026-11-20-184707-realestate-news"
-  },
-  {
-   "topic": "공시가격 현실화율",
-   "category": "부동산",
-   "from": "2026-11-21-realestate"
-  },
   {
    "topic": "선착순 분양",
    "category": "부동산",
@@ -718,6 +710,31 @@
    "topic": "과실비율",
    "category": "보험",
    "from": "2026-12-02-130603-insurance-news"
+  },
+  {
+   "topic": "프로젝트파이낸싱",
+   "category": "부동산",
+   "from": "2026-12-03-realestate"
+  },
+  {
+   "topic": "배타적 사용권",
+   "category": "보험",
+   "from": "2026-12-03-insurance"
+  },
+  {
+   "topic": "보험계약법",
+   "category": "보험",
+   "from": "2026-12-03-insurance"
+  },
+  {
+   "topic": "민간참여 공공분양",
+   "category": "부동산",
+   "from": "2026-12-03-130845-realestate-news"
+  },
+  {
+   "topic": "미등기거래",
+   "category": "부동산",
+   "from": "2026-12-03-130927-realestate-news"
   }
  ]
 }
