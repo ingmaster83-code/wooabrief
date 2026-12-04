@@ -85,24 +85,12 @@
   "자산신탁",
   "공시가격현실화율",
   "선착순분양",
-  "운전자보험"
+  "운전자보험",
+  "실거주의무",
+  "신탁분양",
+  "특약"
  ],
  "queue": [
-  {
-   "topic": "실거주 의무",
-   "category": "부동산",
-   "from": "2026-11-21-090717-realestate-news"
-  },
-  {
-   "topic": "신탁 분양",
-   "category": "부동산",
-   "from": "2026-11-21-090717-realestate-news"
-  },
-  {
-   "topic": "특약",
-   "category": "보험",
-   "from": "2026-11-21-090752-insurance-news"
-  },
   {
    "topic": "양성종양",
    "category": "보험",
@@ -752,6 +740,26 @@
    "topic": "중도금 집단대출",
    "category": "부동산",
    "from": "2026-12-04-142919-realestate-news"
+  },
+  {
+   "topic": "즉시연금보험",
+   "category": "보험",
+   "from": "2026-12-04-230401-insurance-news"
+  },
+  {
+   "topic": "퇴직연금 디폴트옵션",
+   "category": "보험",
+   "from": "2026-12-04-230401-insurance-news"
+  },
+  {
+   "topic": "상생기금",
+   "category": "보험",
+   "from": "2026-12-04-230401-insurance-news"
+  },
+  {
+   "topic": "진단비",
+   "category": "보험",
+   "from": "2026-12-04-230443-insurance-news"
   }
  ]
 }
