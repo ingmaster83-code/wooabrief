@@ -1,5 +1,5 @@
 {
- "lastKind": "guide",
+ "lastKind": "news",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -760,6 +760,31 @@
    "topic": "진단비",
    "category": "보험",
    "from": "2026-12-04-230443-insurance-news"
+  },
+  {
+   "topic": "자동차손해배상진흥원",
+   "category": "보험",
+   "from": "2026-12-05-insurance"
+  },
+  {
+   "topic": "증권시장안정펀드",
+   "category": "보험",
+   "from": "2026-12-05-insurance"
+  },
+  {
+   "topic": "화재배상책임보장",
+   "category": "보험",
+   "from": "2026-12-05-insurance"
+  },
+  {
+   "topic": "입주",
+   "category": "부동산",
+   "from": "2026-12-05-070654-realestate-news"
+  },
+  {
+   "topic": "하우징 갤러리",
+   "category": "부동산",
+   "from": "2026-12-05-070654-realestate-news"
   }
  ]
 }
