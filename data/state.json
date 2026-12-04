@@ -83,19 +83,11 @@
   "주택청약종합저축",
   "전월세안심신탁",
   "자산신탁",
-  "공시가격현실화율"
+  "공시가격현실화율",
+  "선착순분양",
+  "운전자보험"
  ],
  "queue": [
-  {
-   "topic": "선착순 분양",
-   "category": "부동산",
-   "from": "2026-11-21-realestate"
-  },
-  {
-   "topic": "운전자보험",
-   "category": "보험",
-   "from": "2026-11-21-insurance"
-  },
   {
    "topic": "실거주 의무",
    "category": "부동산",
@@ -735,6 +727,31 @@
    "topic": "미등기거래",
    "category": "부동산",
    "from": "2026-12-03-130927-realestate-news"
+  },
+  {
+   "topic": "주택화재보험",
+   "category": "보험",
+   "from": "2026-12-04-insurance"
+  },
+  {
+   "topic": "신탁",
+   "category": "보험",
+   "from": "2026-12-04-insurance"
+  },
+  {
+   "topic": "소유권 이전 조건부 전세대출",
+   "category": "부동산",
+   "from": "2026-12-04-142848-realestate-news"
+  },
+  {
+   "topic": "미분양관리지역",
+   "category": "부동산",
+   "from": "2026-12-04-142848-realestate-news"
+  },
+  {
+   "topic": "중도금 집단대출",
+   "category": "부동산",
+   "from": "2026-12-04-142919-realestate-news"
   }
  ]
 }
