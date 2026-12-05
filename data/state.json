@@ -91,24 +91,12 @@
   "특약",
   "양성종양",
   "통합심의",
-  "추가분담금"
+  "추가분담금",
+  "공시가격",
+  "현실화율",
+  "보유세"
  ],
  "queue": [
-  {
-   "topic": "공시가격",
-   "category": "부동산",
-   "from": "2026-11-21-163616-realestate-news"
-  },
-  {
-   "topic": "현실화율",
-   "category": "부동산",
-   "from": "2026-11-21-163616-realestate-news"
-  },
-  {
-   "topic": "보유세",
-   "category": "부동산",
-   "from": "2026-11-21-163616-realestate-news"
-  },
   {
    "topic": "시간제보육",
    "category": "부동산",
@@ -803,6 +791,31 @@
    "topic": "사업시행인가",
    "category": "부동산",
    "from": "2026-12-05-124606-realestate-news"
+  },
+  {
+   "topic": "공동주택 실거래지수",
+   "category": "부동산",
+   "from": "2026-12-05-220006-realestate-news"
+  },
+  {
+   "topic": "주택가격동향 조사",
+   "category": "부동산",
+   "from": "2026-12-05-220006-realestate-news"
+  },
+  {
+   "topic": "노인복지주택",
+   "category": "부동산",
+   "from": "2026-12-05-220035-realestate-news"
+  },
+  {
+   "topic": "보증금반환보증",
+   "category": "부동산",
+   "from": "2026-12-05-220035-realestate-news"
+  },
+  {
+   "topic": "전매 제한",
+   "category": "부동산",
+   "from": "2026-12-05-220111-realestate-news"
   }
  ]
 }
