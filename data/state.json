@@ -97,24 +97,12 @@
   "보유세",
   "시간제보육",
   "임대어린이집",
-  "복리시설"
+  "복리시설",
+  "esg공시",
+  "보험금청구",
+  "분쟁조정"
  ],
  "queue": [
-  {
-   "topic": "ESG 공시",
-   "category": "보험",
-   "from": "2026-11-22-063225-insurance-news"
-  },
-  {
-   "topic": "보험금 청구",
-   "category": "보험",
-   "from": "2026-11-22-063225-insurance-news"
-  },
-  {
-   "topic": "분쟁조정",
-   "category": "보험",
-   "from": "2026-11-22-063225-insurance-news"
-  },
   {
    "topic": "주거형 오피스텔",
    "category": "부동산",
@@ -819,6 +807,21 @@
    "topic": "전월세 시장",
    "category": "부동산",
    "from": "2026-12-06-113551-realestate-news"
+  },
+  {
+   "topic": "대출규제",
+   "category": "부동산",
+   "from": "2026-12-06-202914-realestate-news"
+  },
+  {
+   "topic": "민간공공임대주택",
+   "category": "부동산",
+   "from": "2026-12-06-202948-realestate-news"
+  },
+  {
+   "topic": "도심공공주택복합사업",
+   "category": "부동산",
+   "from": "2026-12-06-203026-realestate-news"
   }
  ]
 }
