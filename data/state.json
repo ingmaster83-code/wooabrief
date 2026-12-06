@@ -95,19 +95,11 @@
   "공시가격",
   "현실화율",
   "보유세",
-  "시간제보육"
+  "시간제보육",
+  "임대어린이집",
+  "복리시설"
  ],
  "queue": [
-  {
-   "topic": "임대어린이집",
-   "category": "부동산",
-   "from": "2026-11-21-163654-realestate-news"
-  },
-  {
-   "topic": "복리시설",
-   "category": "부동산",
-   "from": "2026-11-21-163654-realestate-news"
-  },
   {
    "topic": "ESG 공시",
    "category": "보험",
@@ -812,6 +804,21 @@
    "topic": "전매 제한",
    "category": "부동산",
    "from": "2026-12-05-220111-realestate-news"
+  },
+  {
+   "topic": "계약갱신요구권",
+   "category": "부동산",
+   "from": "2026-12-06-realestate"
+  },
+  {
+   "topic": "주택연금",
+   "category": "부동산",
+   "from": "2026-12-06-realestate"
+  },
+  {
+   "topic": "전월세 시장",
+   "category": "부동산",
+   "from": "2026-12-06-113551-realestate-news"
   }
  ]
 }
