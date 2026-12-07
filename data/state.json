@@ -100,19 +100,11 @@
   "복리시설",
   "esg공시",
   "보험금청구",
-  "분쟁조정"
+  "분쟁조정",
+  "주거형오피스텔",
+  "증여세"
  ],
  "queue": [
-  {
-   "topic": "주거형 오피스텔",
-   "category": "부동산",
-   "from": "2026-11-22-realestate"
-  },
-  {
-   "topic": "증여세",
-   "category": "부동산",
-   "from": "2026-11-22-105639-realestate-news"
-  },
   {
    "topic": "실거래가",
    "category": "부동산",
@@ -822,6 +814,41 @@
    "topic": "도심공공주택복합사업",
    "category": "부동산",
    "from": "2026-12-06-203026-realestate-news"
+  },
+  {
+   "topic": "재개발정비사업",
+   "category": "부동산",
+   "from": "2026-12-07-realestate"
+  },
+  {
+   "topic": "상승거래비중",
+   "category": "부동산",
+   "from": "2026-12-07-realestate"
+  },
+  {
+   "topic": "디에이치 프라우드",
+   "category": "부동산",
+   "from": "2026-12-07-realestate"
+  },
+  {
+   "topic": "퇴직연금",
+   "category": "보험",
+   "from": "2026-12-07-insurance"
+  },
+  {
+   "topic": "간편심사보험",
+   "category": "보험",
+   "from": "2026-12-07-insurance"
+  },
+  {
+   "topic": "상승거래",
+   "category": "부동산",
+   "from": "2026-12-07-102743-realestate-news"
+  },
+  {
+   "topic": "입주지원금",
+   "category": "부동산",
+   "from": "2026-12-07-102814-realestate-news"
   }
  ]
 }
