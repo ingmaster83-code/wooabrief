@@ -102,24 +102,12 @@
   "보험금청구",
   "분쟁조정",
   "주거형오피스텔",
-  "증여세"
+  "증여세",
+  "실거래가",
+  "시가",
+  "분양"
  ],
  "queue": [
-  {
-   "topic": "실거래가",
-   "category": "부동산",
-   "from": "2026-11-22-105639-realestate-news"
-  },
-  {
-   "topic": "시가",
-   "category": "부동산",
-   "from": "2026-11-22-105639-realestate-news"
-  },
-  {
-   "topic": "분양",
-   "category": "부동산",
-   "from": "2026-11-22-105729-realestate-news"
-  },
   {
    "topic": "노후 아파트",
    "category": "부동산",
@@ -849,6 +837,36 @@
    "topic": "입주지원금",
    "category": "부동산",
    "from": "2026-12-07-102814-realestate-news"
+  },
+  {
+   "topic": "분양가심사위원회",
+   "category": "부동산",
+   "from": "2026-12-07-192711-realestate-news"
+  },
+  {
+   "topic": "입주자모집공고",
+   "category": "부동산",
+   "from": "2026-12-07-192711-realestate-news"
+  },
+  {
+   "topic": "조합원 지위승계",
+   "category": "부동산",
+   "from": "2026-12-07-192742-realestate-news"
+  },
+  {
+   "topic": "관리처분인가",
+   "category": "부동산",
+   "from": "2026-12-07-192742-realestate-news"
+  },
+  {
+   "topic": "재개발구역 지정",
+   "category": "부동산",
+   "from": "2026-12-07-192742-realestate-news"
+  },
+  {
+   "topic": "재당첨 제한",
+   "category": "부동산",
+   "from": "2026-12-07-192815-realestate-news"
   }
  ]
 }
