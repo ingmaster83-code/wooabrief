@@ -1,5 +1,5 @@
 {
- "lastKind": "guide",
+ "lastKind": "news",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -882,6 +882,16 @@
    "topic": "주거약자",
    "category": "부동산",
    "from": "2026-12-08-194807-realestate-news"
+  },
+  {
+   "topic": "대도시권 광역교통시행계획",
+   "category": "부동산",
+   "from": "2026-12-09-realestate"
+  },
+  {
+   "topic": "경영공시",
+   "category": "보험",
+   "from": "2026-12-09-insurance"
   }
  ]
 }
