@@ -107,24 +107,12 @@
   "시가",
   "분양",
   "노후아파트",
-  "주거서비스플랫폼"
+  "주거서비스플랫폼",
+  "입주자대표회의",
+  "업무협약",
+  "매입임대주택"
  ],
  "queue": [
-  {
-   "topic": "입주자대표회의",
-   "category": "부동산",
-   "from": "2026-11-22-183028-realestate-news"
-  },
-  {
-   "topic": "업무협약",
-   "category": "부동산",
-   "from": "2026-11-22-183028-realestate-news"
-  },
-  {
-   "topic": "매입임대주택",
-   "category": "부동산",
-   "from": "2026-11-22-183106-realestate-news"
-  },
   {
    "topic": "양도소득세",
    "category": "부동산",
@@ -874,6 +862,26 @@
    "topic": "고용보험",
    "category": "보험",
    "from": "2026-12-08-085914-insurance-news"
+  },
+  {
+   "topic": "분양전망지수",
+   "category": "부동산",
+   "from": "2026-12-08-194653-realestate-news"
+  },
+  {
+   "topic": "1순위 청약",
+   "category": "부동산",
+   "from": "2026-12-08-194734-realestate-news"
+  },
+  {
+   "topic": "임대료 체납",
+   "category": "부동산",
+   "from": "2026-12-08-194807-realestate-news"
+  },
+  {
+   "topic": "주거약자",
+   "category": "부동산",
+   "from": "2026-12-08-194807-realestate-news"
   }
  ]
 }
