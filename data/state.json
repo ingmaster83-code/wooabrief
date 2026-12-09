@@ -110,24 +110,12 @@
   "주거서비스플랫폼",
   "입주자대표회의",
   "업무협약",
-  "매입임대주택"
+  "매입임대주택",
+  "양도소득세",
+  "헌법소원",
+  "재개발"
  ],
  "queue": [
-  {
-   "topic": "양도소득세",
-   "category": "부동산",
-   "from": "2026-11-22-183106-realestate-news"
-  },
-  {
-   "topic": "헌법소원",
-   "category": "부동산",
-   "from": "2026-11-22-183106-realestate-news"
-  },
-  {
-   "topic": "재개발",
-   "category": "부동산",
-   "from": "2026-11-22-183146-realestate-news"
-  },
   {
    "topic": "시공사 선정",
    "category": "부동산",
@@ -892,6 +880,16 @@
    "topic": "경영공시",
    "category": "보험",
    "from": "2026-12-09-insurance"
+  },
+  {
+   "topic": "LH청약플러스",
+   "category": "부동산",
+   "from": "2026-12-09-155955-realestate-news"
+  },
+  {
+   "topic": "통합공공임대주택",
+   "category": "부동산",
+   "from": "2026-12-09-160042-realestate-news"
   }
  ]
 }
