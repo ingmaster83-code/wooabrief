@@ -113,24 +113,12 @@
   "매입임대주택",
   "양도소득세",
   "헌법소원",
-  "재개발"
+  "재개발",
+  "시공사선정",
+  "관리처분계획",
+  "보험계약서비스마진(csm)"
  ],
  "queue": [
-  {
-   "topic": "시공사 선정",
-   "category": "부동산",
-   "from": "2026-11-22-183146-realestate-news"
-  },
-  {
-   "topic": "관리처분계획",
-   "category": "부동산",
-   "from": "2026-11-22-183146-realestate-news"
-  },
-  {
-   "topic": "보험계약서비스마진(CSM)",
-   "category": "보험",
-   "from": "2026-11-23-insurance"
-  },
   {
    "topic": "5세대 실손보험",
    "category": "보험",
@@ -915,6 +903,11 @@
    "topic": "주택정비형 재개발사업",
    "category": "부동산",
    "from": "2026-12-10-071802-realestate-news"
+  },
+  {
+   "topic": "입주전망지수",
+   "category": "부동산",
+   "from": "2026-12-10-194125-realestate-news"
   }
  ]
 }
