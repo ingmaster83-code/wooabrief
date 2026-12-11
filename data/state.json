@@ -1,5 +1,5 @@
 {
- "lastKind": "news",
+ "lastKind": "guide",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -116,19 +116,11 @@
   "재개발",
   "시공사선정",
   "관리처분계획",
-  "보험계약서비스마진(csm)"
+  "보험계약서비스마진(csm)",
+  "5세대실손보험",
+  "보험료할인제도"
  ],
  "queue": [
-  {
-   "topic": "5세대 실손보험",
-   "category": "보험",
-   "from": "2026-11-23-082050-insurance-news"
-  },
-  {
-   "topic": "보험료 할인제도",
-   "category": "보험",
-   "from": "2026-11-23-082050-insurance-news"
-  },
   {
    "topic": "해약환급금",
    "category": "보험",
@@ -908,6 +900,36 @@
    "topic": "입주전망지수",
    "category": "부동산",
    "from": "2026-12-10-194125-realestate-news"
+  },
+  {
+   "topic": "정비사업대출보증",
+   "category": "부동산",
+   "from": "2026-12-11-realestate"
+  },
+  {
+   "topic": "양육친화주택",
+   "category": "부동산",
+   "from": "2026-12-11-realestate"
+  },
+  {
+   "topic": "거주의무기간",
+   "category": "부동산",
+   "from": "2026-12-11-131227-realestate-news"
+  },
+  {
+   "topic": "전세가격지수",
+   "category": "부동산",
+   "from": "2026-12-11-131227-realestate-news"
+  },
+  {
+   "topic": "입주권",
+   "category": "부동산",
+   "from": "2026-12-11-131318-realestate-news"
+  },
+  {
+   "topic": "추진위원회",
+   "category": "부동산",
+   "from": "2026-12-11-131318-realestate-news"
   }
  ]
 }
