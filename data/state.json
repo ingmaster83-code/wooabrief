@@ -1,5 +1,5 @@
 {
- "lastKind": "news",
+ "lastKind": "guide",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -118,19 +118,11 @@
   "관리처분계획",
   "보험계약서비스마진(csm)",
   "5세대실손보험",
-  "보험료할인제도"
+  "보험료할인제도",
+  "해약환급금",
+  "지급여력비율"
  ],
  "queue": [
-  {
-   "topic": "해약환급금",
-   "category": "보험",
-   "from": "2026-11-23-082123-insurance-news"
-  },
-  {
-   "topic": "지급여력비율",
-   "category": "보험",
-   "from": "2026-11-23-082123-insurance-news"
-  },
   {
    "topic": "주거복합단지",
    "category": "부동산",
@@ -930,6 +922,21 @@
    "topic": "추진위원회",
    "category": "부동산",
    "from": "2026-12-11-131318-realestate-news"
+  },
+  {
+   "topic": "공매",
+   "category": "부동산",
+   "from": "2026-12-12-realestate"
+  },
+  {
+   "topic": "미분양 아파트",
+   "category": "부동산",
+   "from": "2026-12-12-202221-realestate-news"
+  },
+  {
+   "topic": "아파트",
+   "category": "부동산",
+   "from": "2026-12-12-202300-realestate-news"
   }
  ]
 }
