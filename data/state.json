@@ -1,5 +1,5 @@
 {
- "lastKind": "guide",
+ "lastKind": "news",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -120,19 +120,11 @@
   "5세대실손보험",
   "보험료할인제도",
   "해약환급금",
-  "지급여력비율"
+  "지급여력비율",
+  "주거복합단지",
+  "영구임대주택"
  ],
  "queue": [
-  {
-   "topic": "주거복합단지",
-   "category": "부동산",
-   "from": "2026-11-23-125434-realestate-news"
-  },
-  {
-   "topic": "영구임대주택",
-   "category": "부동산",
-   "from": "2026-11-23-125434-realestate-news"
-  },
   {
    "topic": "입주 물량",
    "category": "부동산",
@@ -937,6 +929,31 @@
    "topic": "아파트",
    "category": "부동산",
    "from": "2026-12-12-202300-realestate-news"
+  },
+  {
+   "topic": "지체상금",
+   "category": "부동산",
+   "from": "2026-12-13-120914-realestate-news"
+  },
+  {
+   "topic": "임대주택 등록",
+   "category": "부동산",
+   "from": "2026-12-13-120950-realestate-news"
+  },
+  {
+   "topic": "다주택자 양도세 중과",
+   "category": "부동산",
+   "from": "2026-12-13-120950-realestate-news"
+  },
+  {
+   "topic": "매장문화재",
+   "category": "부동산",
+   "from": "2026-12-13-121016-realestate-news"
+  },
+  {
+   "topic": "정밀 발굴조사",
+   "category": "부동산",
+   "from": "2026-12-13-121016-realestate-news"
   }
  ]
 }
