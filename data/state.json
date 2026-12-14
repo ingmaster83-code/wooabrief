@@ -1,5 +1,5 @@
 {
- "lastKind": "news",
+ "lastKind": "guide",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -122,19 +122,11 @@
   "해약환급금",
   "지급여력비율",
   "주거복합단지",
-  "영구임대주택"
+  "영구임대주택",
+  "입주물량",
+  "일조심의"
  ],
  "queue": [
-  {
-   "topic": "입주 물량",
-   "category": "부동산",
-   "from": "2026-11-23-125513-realestate-news"
-  },
-  {
-   "topic": "일조 심의",
-   "category": "부동산",
-   "from": "2026-11-23-125546-realestate-news"
-  },
   {
    "topic": "아파트 청약",
    "category": "부동산",
@@ -954,6 +946,11 @@
    "topic": "정밀 발굴조사",
    "category": "부동산",
    "from": "2026-12-13-121016-realestate-news"
+  },
+  {
+   "topic": "입주장",
+   "category": "부동산",
+   "from": "2026-12-14-170911-realestate-news"
   }
  ]
 }
