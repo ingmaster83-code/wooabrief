@@ -124,19 +124,11 @@
   "주거복합단지",
   "영구임대주택",
   "입주물량",
-  "일조심의"
+  "일조심의",
+  "아파트청약",
+  "임대주택"
  ],
  "queue": [
-  {
-   "topic": "아파트 청약",
-   "category": "부동산",
-   "from": "2026-11-23-230713-realestate-news"
-  },
-  {
-   "topic": "임대주택",
-   "category": "부동산",
-   "from": "2026-11-23-230751-realestate-news"
-  },
   {
    "topic": "정비사업",
    "category": "부동산",
@@ -951,6 +943,26 @@
    "topic": "입주장",
    "category": "부동산",
    "from": "2026-12-14-170911-realestate-news"
+  },
+  {
+   "topic": "전국주택가격동향조사",
+   "category": "부동산",
+   "from": "2026-12-15-realestate"
+  },
+  {
+   "topic": "예비타당성조사",
+   "category": "부동산",
+   "from": "2026-12-15-realestate"
+  },
+  {
+   "topic": "금융소비자보호 실태평가",
+   "category": "보험",
+   "from": "2026-12-15-insurance"
+  },
+  {
+   "topic": "담보인정비율",
+   "category": "부동산",
+   "from": "2026-12-15-143042-realestate-news"
   }
  ]
 }
