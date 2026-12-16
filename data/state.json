@@ -128,24 +128,12 @@
   "아파트청약",
   "임대주택",
   "정비사업",
-  "정당계약"
+  "정당계약",
+  "재건축정비사업",
+  "개인형퇴직연금",
+  "불완전판매"
  ],
  "queue": [
-  {
-   "topic": "재건축정비사업",
-   "category": "부동산",
-   "from": "2026-11-24-realestate"
-  },
-  {
-   "topic": "개인형 퇴직연금",
-   "category": "보험",
-   "from": "2026-11-24-insurance"
-  },
-  {
-   "topic": "불완전판매",
-   "category": "보험",
-   "from": "2026-11-24-insurance"
-  },
   {
    "topic": "직주근접",
    "category": "부동산",
@@ -975,6 +963,16 @@
    "topic": "조건부 통과",
    "category": "부동산",
    "from": "2026-12-16-102955-realestate-news"
+  },
+  {
+   "topic": "전세의 월세화",
+   "category": "부동산",
+   "from": "2026-12-16-215157-realestate-news"
+  },
+  {
+   "topic": "보험사기",
+   "category": "보험",
+   "from": "2026-12-16-215229-insurance-news"
   }
  ]
 }
