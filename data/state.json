@@ -126,19 +126,11 @@
   "입주물량",
   "일조심의",
   "아파트청약",
-  "임대주택"
+  "임대주택",
+  "정비사업",
+  "정당계약"
  ],
  "queue": [
-  {
-   "topic": "정비사업",
-   "category": "부동산",
-   "from": "2026-11-23-230751-realestate-news"
-  },
-  {
-   "topic": "정당계약",
-   "category": "부동산",
-   "from": "2026-11-23-230829-realestate-news"
-  },
   {
    "topic": "재건축정비사업",
    "category": "부동산",
@@ -963,6 +955,26 @@
    "topic": "담보인정비율",
    "category": "부동산",
    "from": "2026-12-15-143042-realestate-news"
+  },
+  {
+   "topic": "해약환급금준비금",
+   "category": "보험",
+   "from": "2026-12-16-insurance"
+  },
+  {
+   "topic": "통합연금포털",
+   "category": "보험",
+   "from": "2026-12-16-insurance"
+  },
+  {
+   "topic": "서비스 면적",
+   "category": "부동산",
+   "from": "2026-12-16-102955-realestate-news"
+  },
+  {
+   "topic": "조건부 통과",
+   "category": "부동산",
+   "from": "2026-12-16-102955-realestate-news"
   }
  ]
 }
