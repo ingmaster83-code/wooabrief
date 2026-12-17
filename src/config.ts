@@ -4,7 +4,7 @@ export const SITE_DOMAIN = 'wooabrief.wooahouse.com';
 export const SITE_TITLE = '우아브리핑 - 오늘의 부동산·보험 이슈 정리';
 export const SITE_DESC = '부동산·보험 분야의 오늘 이슈를 매일 아침 쉽게 정리해 드립니다. 전세·청약·대출·실손보험 등 생활 금융 소식을 한눈에.';
 export const CATEGORIES = ['부동산', '보험'] as const;
-export const CONTACT_EMAIL = 'ingmaster83@gmail.com';
+export const CONTACT_EMAIL = 'wooahouse02@gmail.com';
 
 export const ADSENSE_CLIENT = 'ca-pub-6464921081676309';
 export const GA_ID = 'G-9ZGENFSXWC';
