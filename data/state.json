@@ -137,19 +137,11 @@
   "공공임대주택",
   "재건축분담금",
   "월세",
-  "총부채원리금상환비율(dsr)"
+  "총부채원리금상환비율(dsr)",
+  "월세세액공제",
+  "임대차계약갱신요구권"
  ],
  "queue": [
-  {
-   "topic": "월세 세액공제",
-   "category": "부동산",
-   "from": "2026-11-24-210738-realestate-news"
-  },
-  {
-   "topic": "임대차 계약 갱신요구권",
-   "category": "부동산",
-   "from": "2026-11-24-210738-realestate-news"
-  },
   {
    "topic": "무순위청약",
    "category": "부동산",
@@ -974,6 +966,31 @@
    "topic": "주택금융공사",
    "category": "부동산",
    "from": "2026-12-17-174518-realestate-news"
+  },
+  {
+   "topic": "관리처분총회",
+   "category": "부동산",
+   "from": "2026-12-18-realestate"
+  },
+  {
+   "topic": "신생아 특례",
+   "category": "부동산",
+   "from": "2026-12-18-realestate"
+  },
+  {
+   "topic": "장기전세주택",
+   "category": "부동산",
+   "from": "2026-12-18-084710-realestate-news"
+  },
+  {
+   "topic": "전월세신고제",
+   "category": "부동산",
+   "from": "2026-12-18-084710-realestate-news"
+  },
+  {
+   "topic": "시가총액",
+   "category": "부동산",
+   "from": "2026-12-18-084756-realestate-news"
   }
  ]
 }
