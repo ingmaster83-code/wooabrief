@@ -132,19 +132,11 @@
   "재건축정비사업",
   "개인형퇴직연금",
   "불완전판매",
-  "직주근접"
+  "직주근접",
+  "청약경쟁률",
+  "공공임대주택"
  ],
  "queue": [
-  {
-   "topic": "청약 경쟁률",
-   "category": "부동산",
-   "from": "2026-11-24-104857-realestate-news"
-  },
-  {
-   "topic": "공공임대주택",
-   "category": "부동산",
-   "from": "2026-11-24-104932-realestate-news"
-  },
   {
    "topic": "재건축 분담금",
    "category": "부동산",
@@ -979,6 +971,11 @@
    "topic": "안전진단",
    "category": "부동산",
    "from": "2026-12-17-063305-realestate-news"
+  },
+  {
+   "topic": "보증금",
+   "category": "부동산",
+   "from": "2026-12-17-110612-realestate-news"
   }
  ]
 }
