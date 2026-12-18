@@ -139,24 +139,12 @@
   "월세",
   "총부채원리금상환비율(dsr)",
   "월세세액공제",
-  "임대차계약갱신요구권"
+  "임대차계약갱신요구권",
+  "무순위청약",
+  "미분양매입확약",
+  "기본형건축비"
  ],
  "queue": [
-  {
-   "topic": "무순위청약",
-   "category": "부동산",
-   "from": "2026-11-25-realestate"
-  },
-  {
-   "topic": "미분양매입확약",
-   "category": "부동산",
-   "from": "2026-11-25-realestate"
-  },
-  {
-   "topic": "기본형 건축비",
-   "category": "부동산",
-   "from": "2026-11-25-074115-realestate-news"
-  },
   {
    "topic": "전세임대",
    "category": "부동산",
@@ -991,6 +979,11 @@
    "topic": "시가총액",
    "category": "부동산",
    "from": "2026-12-18-084756-realestate-news"
+  },
+  {
+   "topic": "정비사업 통합심의",
+   "category": "부동산",
+   "from": "2026-12-18-131836-realestate-news"
   }
  ]
 }
