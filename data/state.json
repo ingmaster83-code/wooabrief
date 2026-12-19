@@ -145,19 +145,11 @@
   "기본형건축비",
   "전세임대",
   "확정일자",
-  "개인형퇴직연금(irp)"
+  "개인형퇴직연금(irp)",
+  "분할연금",
+  "이율보증형상품"
  ],
  "queue": [
-  {
-   "topic": "분할연금",
-   "category": "보험",
-   "from": "2026-11-25-141735-insurance-news"
-  },
-  {
-   "topic": "이율보증형 상품",
-   "category": "보험",
-   "from": "2026-11-25-141735-insurance-news"
-  },
   {
    "topic": "공적주택",
    "category": "부동산",
@@ -1002,6 +994,41 @@
    "topic": "간병보험",
    "category": "보험",
    "from": "2026-12-18-194458-insurance-news"
+  },
+  {
+   "topic": "선박 사이버보험",
+   "category": "보험",
+   "from": "2026-12-19-insurance"
+  },
+  {
+   "topic": "보험중개사",
+   "category": "보험",
+   "from": "2026-12-19-insurance"
+  },
+  {
+   "topic": "특별정비구역",
+   "category": "부동산",
+   "from": "2026-12-19-091240-realestate-news"
+  },
+  {
+   "topic": "정비계획",
+   "category": "부동산",
+   "from": "2026-12-19-091240-realestate-news"
+  },
+  {
+   "topic": "토양환경보전법",
+   "category": "부동산",
+   "from": "2026-12-19-091303-realestate-news"
+  },
+  {
+   "topic": "정밀조사",
+   "category": "부동산",
+   "from": "2026-12-19-091303-realestate-news"
+  },
+  {
+   "topic": "사업시행자",
+   "category": "부동산",
+   "from": "2026-12-19-091303-realestate-news"
   }
  ]
 }
