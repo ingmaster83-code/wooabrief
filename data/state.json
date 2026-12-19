@@ -150,29 +150,13 @@
   "이율보증형상품",
   "공적주택",
   "보험금청구권신탁",
-  "치매보험"
+  "치매보험",
+  "장기간병보험",
+  "단기임대",
+  "공적임대주택",
+  "임차권등기명령"
  ],
  "queue": [
-  {
-   "topic": "장기간병보험",
-   "category": "보험",
-   "from": "2026-11-26-090516-insurance-news"
-  },
-  {
-   "topic": "단기임대",
-   "category": "부동산",
-   "from": "2026-11-26-090548-realestate-news"
-  },
-  {
-   "topic": "공적임대주택",
-   "category": "부동산",
-   "from": "2026-11-26-090548-realestate-news"
-  },
-  {
-   "topic": "임차권등기명령",
-   "category": "부동산",
-   "from": "2026-11-26-174527-realestate-news"
-  },
   {
    "topic": "전세사기",
    "category": "부동산",
@@ -1032,6 +1016,26 @@
    "topic": "임대차 계약",
    "category": "부동산",
    "from": "2026-12-19-143753-realestate-news"
+  },
+  {
+   "topic": "장기보유특별공제",
+   "category": "부동산",
+   "from": "2026-12-19-203631-realestate-news"
+  },
+  {
+   "topic": "고용보험료",
+   "category": "보험",
+   "from": "2026-12-19-203658-insurance-news"
+  },
+  {
+   "topic": "실업급여",
+   "category": "보험",
+   "from": "2026-12-19-203658-insurance-news"
+  },
+  {
+   "topic": "고용보험료율 할증",
+   "category": "보험",
+   "from": "2026-12-19-203658-insurance-news"
   }
  ]
 }
