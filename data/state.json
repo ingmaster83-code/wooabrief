@@ -1,5 +1,5 @@
 {
- "lastKind": "guide",
+ "lastKind": "news",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -154,14 +154,10 @@
   "장기간병보험",
   "단기임대",
   "공적임대주택",
-  "임차권등기명령"
+  "임차권등기명령",
+  "전세사기"
  ],
  "queue": [
-  {
-   "topic": "전세사기",
-   "category": "부동산",
-   "from": "2026-11-26-174527-realestate-news"
-  },
   {
    "topic": "보증금지원형 장기안심주택",
    "category": "부동산",
@@ -1036,6 +1032,16 @@
    "topic": "고용보험료율 할증",
    "category": "보험",
    "from": "2026-12-19-203658-insurance-news"
+  },
+  {
+   "topic": "총부채상환비율",
+   "category": "부동산",
+   "from": "2026-12-20-081831-realestate-news"
+  },
+  {
+   "topic": "가계대출 규제",
+   "category": "부동산",
+   "from": "2026-12-20-081831-realestate-news"
   }
  ]
 }
