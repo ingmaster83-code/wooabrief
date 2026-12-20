@@ -158,24 +158,12 @@
   "전세사기",
   "보증금지원형장기안심주택",
   "등록임대주택",
-  "공공주택"
+  "공공주택",
+  "매매가격지수",
+  "종합부동산세",
+  "주택도시보증공사"
  ],
  "queue": [
-  {
-   "topic": "매매가격지수",
-   "category": "부동산",
-   "from": "2026-11-26-174749-realestate-news"
-  },
-  {
-   "topic": "종합부동산세",
-   "category": "부동산",
-   "from": "2026-11-27-realestate"
-  },
-  {
-   "topic": "주택도시보증공사",
-   "category": "부동산",
-   "from": "2026-11-27-realestate"
-  },
   {
    "topic": "정부보장사업",
    "category": "보험",
@@ -1050,6 +1038,26 @@
    "topic": "공동주택관리법",
    "category": "부동산",
    "from": "2026-12-20-111156-realestate-news"
+  },
+  {
+   "topic": "수수료율",
+   "category": "부동산",
+   "from": "2026-12-20-173708-realestate-news"
+  },
+  {
+   "topic": "주택 착공",
+   "category": "부동산",
+   "from": "2026-12-20-173748-realestate-news"
+  },
+  {
+   "topic": "주택 분양",
+   "category": "부동산",
+   "from": "2026-12-20-173748-realestate-news"
+  },
+  {
+   "topic": "주택임대차보호법",
+   "category": "부동산",
+   "from": "2026-12-20-173820-realestate-news"
   }
  ]
 }
