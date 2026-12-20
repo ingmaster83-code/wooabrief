@@ -155,24 +155,12 @@
   "단기임대",
   "공적임대주택",
   "임차권등기명령",
-  "전세사기"
+  "전세사기",
+  "보증금지원형장기안심주택",
+  "등록임대주택",
+  "공공주택"
  ],
  "queue": [
-  {
-   "topic": "보증금지원형 장기안심주택",
-   "category": "부동산",
-   "from": "2026-11-26-174619-realestate-news"
-  },
-  {
-   "topic": "등록임대주택",
-   "category": "부동산",
-   "from": "2026-11-26-174619-realestate-news"
-  },
-  {
-   "topic": "공공주택",
-   "category": "부동산",
-   "from": "2026-11-26-174619-realestate-news"
-  },
   {
    "topic": "매매가격지수",
    "category": "부동산",
@@ -1042,6 +1030,26 @@
    "topic": "가계대출 규제",
    "category": "부동산",
    "from": "2026-12-20-081831-realestate-news"
+  },
+  {
+   "topic": "주택재건축 정비사업",
+   "category": "부동산",
+   "from": "2026-12-20-111045-realestate-news"
+  },
+  {
+   "topic": "중도금",
+   "category": "부동산",
+   "from": "2026-12-20-111045-realestate-news"
+  },
+  {
+   "topic": "공정시장가액비율",
+   "category": "부동산",
+   "from": "2026-12-20-111125-realestate-news"
+  },
+  {
+   "topic": "공동주택관리법",
+   "category": "부동산",
+   "from": "2026-12-20-111156-realestate-news"
   }
  ]
 }
