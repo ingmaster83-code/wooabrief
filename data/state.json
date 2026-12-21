@@ -162,24 +162,12 @@
   "매매가격지수",
   "종합부동산세",
   "주택도시보증공사",
-  "정부보장사업"
+  "정부보장사업",
+  "신도시",
+  "주민등록인구통계",
+  "손해율"
  ],
  "queue": [
-  {
-   "topic": "신도시",
-   "category": "부동산",
-   "from": "2026-11-27-110415-realestate-news"
-  },
-  {
-   "topic": "주민등록 인구통계",
-   "category": "부동산",
-   "from": "2026-11-27-110415-realestate-news"
-  },
-  {
-   "topic": "손해율",
-   "category": "보험",
-   "from": "2026-11-27-110453-insurance-news"
-  },
   {
    "topic": "중도금 대출",
    "category": "부동산",
@@ -1059,6 +1047,31 @@
    "topic": "판매수수료 분급제",
    "category": "보험",
    "from": "2026-12-21-insurance"
+  },
+  {
+   "topic": "보장성보험료",
+   "category": "보험",
+   "from": "2026-12-21-105219-insurance-news"
+  },
+  {
+   "topic": "연금계좌",
+   "category": "보험",
+   "from": "2026-12-21-105219-insurance-news"
+  },
+  {
+   "topic": "미리내집",
+   "category": "부동산",
+   "from": "2026-12-21-105300-realestate-news"
+  },
+  {
+   "topic": "보편형 건강보험",
+   "category": "보험",
+   "from": "2026-12-21-105350-insurance-news"
+  },
+  {
+   "topic": "장기요양보험",
+   "category": "보험",
+   "from": "2026-12-21-105350-insurance-news"
   }
  ]
 }
