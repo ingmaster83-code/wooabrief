@@ -165,24 +165,12 @@
   "정부보장사업",
   "신도시",
   "주민등록인구통계",
-  "손해율"
+  "손해율",
+  "중도금대출",
+  "모아주택",
+  "신탁방식정비사업"
  ],
  "queue": [
-  {
-   "topic": "중도금 대출",
-   "category": "부동산",
-   "from": "2026-11-27-201359-realestate-news"
-  },
-  {
-   "topic": "모아주택",
-   "category": "부동산",
-   "from": "2026-11-27-201435-realestate-news"
-  },
-  {
-   "topic": "신탁방식 정비사업",
-   "category": "부동산",
-   "from": "2026-11-27-201435-realestate-news"
-  },
   {
    "topic": "도시정비형 재개발사업",
    "category": "부동산",
@@ -1072,6 +1060,26 @@
    "topic": "장기요양보험",
    "category": "보험",
    "from": "2026-12-21-105350-insurance-news"
+  },
+  {
+   "topic": "전세대출",
+   "category": "부동산",
+   "from": "2026-12-21-173027-realestate-news"
+  },
+  {
+   "topic": "공공매입임대",
+   "category": "부동산",
+   "from": "2026-12-21-173027-realestate-news"
+  },
+  {
+   "topic": "주택수급협의체",
+   "category": "부동산",
+   "from": "2026-12-21-173125-realestate-news"
+  },
+  {
+   "topic": "관리처분",
+   "category": "부동산",
+   "from": "2026-12-21-173125-realestate-news"
   }
  ]
 }
