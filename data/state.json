@@ -168,19 +168,11 @@
   "손해율",
   "중도금대출",
   "모아주택",
-  "신탁방식정비사업"
+  "신탁방식정비사업",
+  "도시정비형재개발사업",
+  "주거용오피스텔"
  ],
  "queue": [
-  {
-   "topic": "도시정비형 재개발사업",
-   "category": "부동산",
-   "from": "2026-11-27-201435-realestate-news"
-  },
-  {
-   "topic": "주거용 오피스텔",
-   "category": "부동산",
-   "from": "2026-11-27-201507-realestate-news"
-  },
   {
    "topic": "기획부동산",
    "category": "부동산",
@@ -1080,6 +1072,36 @@
    "topic": "관리처분",
    "category": "부동산",
    "from": "2026-12-21-173125-realestate-news"
+  },
+  {
+   "topic": "공공지원 민간임대리츠",
+   "category": "부동산",
+   "from": "2026-12-22-realestate"
+  },
+  {
+   "topic": "리코본드",
+   "category": "부동산",
+   "from": "2026-12-22-realestate"
+  },
+  {
+   "topic": "농작물재해보험",
+   "category": "보험",
+   "from": "2026-12-22-insurance"
+  },
+  {
+   "topic": "서민금융진흥원",
+   "category": "보험",
+   "from": "2026-12-22-insurance"
+  },
+  {
+   "topic": "신용회복위원회",
+   "category": "보험",
+   "from": "2026-12-22-insurance"
+  },
+  {
+   "topic": "HUG 리코본드",
+   "category": "부동산",
+   "from": "2026-12-22-101315-realestate-news"
   }
  ]
 }
