@@ -170,24 +170,12 @@
   "모아주택",
   "신탁방식정비사업",
   "도시정비형재개발사업",
-  "주거용오피스텔"
+  "주거용오피스텔",
+  "기획부동산",
+  "부동산캘린더",
+  "연금저축"
  ],
  "queue": [
-  {
-   "topic": "기획부동산",
-   "category": "부동산",
-   "from": "2026-11-28-realestate"
-  },
-  {
-   "topic": "부동산캘린더",
-   "category": "부동산",
-   "from": "2026-11-28-115348-realestate-news"
-  },
-  {
-   "topic": "연금저축",
-   "category": "보험",
-   "from": "2026-11-28-115424-insurance-news"
-  },
   {
    "topic": "국민연금",
    "category": "보험",
@@ -1102,6 +1090,21 @@
    "topic": "HUG 리코본드",
    "category": "부동산",
    "from": "2026-12-22-101315-realestate-news"
+  },
+  {
+   "topic": "전월세 정책대출",
+   "category": "부동산",
+   "from": "2026-12-22-164806-realestate-news"
+  },
+  {
+   "topic": "공용관리비",
+   "category": "부동산",
+   "from": "2026-12-22-164848-realestate-news"
+  },
+  {
+   "topic": "외국환거래법",
+   "category": "부동산",
+   "from": "2026-12-22-164848-realestate-news"
   }
  ]
 }
