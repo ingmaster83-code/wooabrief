@@ -1,5 +1,5 @@
 {
- "lastKind": "guide",
+ "lastKind": "news",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -1150,6 +1150,11 @@
    "topic": "공공주택 업무처리지침",
    "category": "부동산",
    "from": "2026-12-23-172738-realestate-news"
+  },
+  {
+   "topic": "중과배제",
+   "category": "부동산",
+   "from": "2026-12-24-060850-realestate-news"
   }
  ]
 }
