@@ -1,5 +1,5 @@
 {
- "lastKind": "news",
+ "lastKind": "guide",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -173,19 +173,11 @@
   "주거용오피스텔",
   "기획부동산",
   "부동산캘린더",
-  "연금저축"
+  "연금저축",
+  "국민연금",
+  "시세총액"
  ],
  "queue": [
-  {
-   "topic": "국민연금",
-   "category": "보험",
-   "from": "2026-11-28-115424-insurance-news"
-  },
-  {
-   "topic": "시세총액",
-   "category": "부동산",
-   "from": "2026-11-28-202700-realestate-news"
-  },
   {
    "topic": "1기 신도시",
    "category": "부동산",
@@ -1115,6 +1107,31 @@
    "topic": "선택형 할인특약",
    "category": "보험",
    "from": "2026-12-23-061517-insurance-news"
+  },
+  {
+   "topic": "취득세",
+   "category": "부동산",
+   "from": "2026-12-23-realestate"
+  },
+  {
+   "topic": "국민행복기금",
+   "category": "보험",
+   "from": "2026-12-23-insurance"
+  },
+  {
+   "topic": "중소기업 기술분쟁 소송보험",
+   "category": "보험",
+   "from": "2026-12-23-insurance"
+  },
+  {
+   "topic": "임대리츠",
+   "category": "부동산",
+   "from": "2026-12-23-103554-realestate-news"
+  },
+  {
+   "topic": "회사채",
+   "category": "부동산",
+   "from": "2026-12-23-103554-realestate-news"
   }
  ]
 }
