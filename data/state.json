@@ -175,24 +175,12 @@
   "부동산캘린더",
   "연금저축",
   "국민연금",
-  "시세총액"
+  "시세총액",
+  "1기신도시",
+  "선도지구",
+  "토지사용료"
  ],
  "queue": [
-  {
-   "topic": "1기 신도시",
-   "category": "부동산",
-   "from": "2026-11-28-202733-realestate-news"
-  },
-  {
-   "topic": "선도지구",
-   "category": "부동산",
-   "from": "2026-11-28-202733-realestate-news"
-  },
-  {
-   "topic": "토지사용료",
-   "category": "부동산",
-   "from": "2026-11-28-202804-realestate-news"
-  },
   {
    "topic": "사회주택",
    "category": "부동산",
@@ -1132,6 +1120,36 @@
    "topic": "회사채",
    "category": "부동산",
    "from": "2026-12-23-103554-realestate-news"
+  },
+  {
+   "topic": "실손24",
+   "category": "보험",
+   "from": "2026-12-23-172546-insurance-news"
+  },
+  {
+   "topic": "혁신도시",
+   "category": "부동산",
+   "from": "2026-12-23-172644-realestate-news"
+  },
+  {
+   "topic": "공공기관 지방이전",
+   "category": "부동산",
+   "from": "2026-12-23-172644-realestate-news"
+  },
+  {
+   "topic": "기능군 집적 배치",
+   "category": "부동산",
+   "from": "2026-12-23-172644-realestate-news"
+  },
+  {
+   "topic": "행복주택",
+   "category": "부동산",
+   "from": "2026-12-23-172738-realestate-news"
+  },
+  {
+   "topic": "공공주택 업무처리지침",
+   "category": "부동산",
+   "from": "2026-12-23-172738-realestate-news"
   }
  ]
 }
