@@ -180,24 +180,12 @@
   "선도지구",
   "토지사용료",
   "사회주택",
-  "후순위채"
+  "후순위채",
+  "고정금리목표비율",
+  "고정금리주택담보대출",
+  "중도상환수수료"
  ],
  "queue": [
-  {
-   "topic": "고정금리 목표비율",
-   "category": "부동산",
-   "from": "2026-11-29-094709-realestate-news"
-  },
-  {
-   "topic": "고정금리 주택담보대출",
-   "category": "부동산",
-   "from": "2026-11-29-094709-realestate-news"
-  },
-  {
-   "topic": "중도상환수수료",
-   "category": "부동산",
-   "from": "2026-11-29-094709-realestate-news"
-  },
   {
    "topic": "토지거래허가구역",
    "category": "부동산",
@@ -1182,6 +1170,16 @@
    "topic": "특화 설계",
    "category": "부동산",
    "from": "2026-12-24-104308-realestate-news"
+  },
+  {
+   "topic": "프로젝트파이낸싱(PF) 대출",
+   "category": "부동산",
+   "from": "2026-12-24-172423-realestate-news"
+  },
+  {
+   "topic": "분양대행",
+   "category": "부동산",
+   "from": "2026-12-24-172623-realestate-news"
   }
  ]
 }
