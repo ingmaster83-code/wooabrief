@@ -1,5 +1,5 @@
 {
- "lastKind": "news",
+ "lastKind": "guide",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -178,19 +178,11 @@
   "시세총액",
   "1기신도시",
   "선도지구",
-  "토지사용료"
+  "토지사용료",
+  "사회주택",
+  "후순위채"
  ],
  "queue": [
-  {
-   "topic": "사회주택",
-   "category": "부동산",
-   "from": "2026-11-28-202804-realestate-news"
-  },
-  {
-   "topic": "후순위채",
-   "category": "보험",
-   "from": "2026-11-29-insurance"
-  },
   {
    "topic": "고정금리 목표비율",
    "category": "부동산",
@@ -1155,6 +1147,41 @@
    "topic": "중과배제",
    "category": "부동산",
    "from": "2026-12-24-060850-realestate-news"
+  },
+  {
+   "topic": "도시정비사업",
+   "category": "부동산",
+   "from": "2026-12-24-realestate"
+  },
+  {
+   "topic": "정비사업조합",
+   "category": "부동산",
+   "from": "2026-12-24-realestate"
+  },
+  {
+   "topic": "보험업법",
+   "category": "보험",
+   "from": "2026-12-24-insurance"
+  },
+  {
+   "topic": "표준정관",
+   "category": "부동산",
+   "from": "2026-12-24-104235-realestate-news"
+  },
+  {
+   "topic": "특별정비계획",
+   "category": "부동산",
+   "from": "2026-12-24-104235-realestate-news"
+  },
+  {
+   "topic": "주차 대수 기준",
+   "category": "부동산",
+   "from": "2026-12-24-104308-realestate-news"
+  },
+  {
+   "topic": "특화 설계",
+   "category": "부동산",
+   "from": "2026-12-24-104308-realestate-news"
   }
  ]
 }
