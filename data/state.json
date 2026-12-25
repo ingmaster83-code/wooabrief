@@ -1,5 +1,5 @@
 {
- "lastKind": "news",
+ "lastKind": "guide",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -183,19 +183,11 @@
   "후순위채",
   "고정금리목표비율",
   "고정금리주택담보대출",
-  "중도상환수수료"
+  "중도상환수수료",
+  "토지거래허가구역",
+  "전월세품귀"
  ],
  "queue": [
-  {
-   "topic": "토지거래허가구역",
-   "category": "부동산",
-   "from": "2026-11-29-172219-realestate-news"
-  },
-  {
-   "topic": "전월세 품귀",
-   "category": "부동산",
-   "from": "2026-11-29-172219-realestate-news"
-  },
   {
    "topic": "미니신도시",
    "category": "부동산",
@@ -1185,6 +1177,21 @@
    "topic": "슬럼화",
    "category": "부동산",
    "from": "2026-12-25-060450-realestate-news"
+  },
+  {
+   "topic": "매매수급지수",
+   "category": "부동산",
+   "from": "2026-12-25-realestate"
+  },
+  {
+   "topic": "월세전환율",
+   "category": "부동산",
+   "from": "2026-12-25-103504-realestate-news"
+  },
+  {
+   "topic": "임대차계약갱신청구권",
+   "category": "부동산",
+   "from": "2026-12-25-103504-realestate-news"
   }
  ]
 }
