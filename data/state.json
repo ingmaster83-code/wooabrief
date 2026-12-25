@@ -185,24 +185,12 @@
   "고정금리주택담보대출",
   "중도상환수수료",
   "토지거래허가구역",
-  "전월세품귀"
+  "전월세품귀",
+  "미니신도시",
+  "조경시공능력",
+  "재산세"
  ],
  "queue": [
-  {
-   "topic": "미니신도시",
-   "category": "부동산",
-   "from": "2026-11-29-172253-realestate-news"
-  },
-  {
-   "topic": "조경 시공능력",
-   "category": "부동산",
-   "from": "2026-11-29-172253-realestate-news"
-  },
-  {
-   "topic": "재산세",
-   "category": "부동산",
-   "from": "2026-11-29-172328-realestate-news"
-  },
   {
    "topic": "실손보험",
    "category": "보험",
@@ -1192,6 +1180,16 @@
    "topic": "임대차계약갱신청구권",
    "category": "부동산",
    "from": "2026-12-25-103504-realestate-news"
+  },
+  {
+   "topic": "개인연금",
+   "category": "보험",
+   "from": "2026-12-25-174224-insurance-news"
+  },
+  {
+   "topic": "일반손해보험",
+   "category": "보험",
+   "from": "2026-12-25-174224-insurance-news"
   }
  ]
 }
