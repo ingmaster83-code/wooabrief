@@ -201,19 +201,11 @@
   "사이버보험",
   "청년안심주택",
   "공공지원민간임대주택",
-  "민간임대주택"
+  "민간임대주택",
+  "기준금리",
+  "장기일반민간임대주택"
  ],
  "queue": [
-  {
-   "topic": "기준금리",
-   "category": "부동산",
-   "from": "2026-12-01-154402-realestate-news"
-  },
-  {
-   "topic": "장기일반민간임대주택",
-   "category": "부동산",
-   "from": "2026-12-02-realestate"
-  },
   {
    "topic": "개인정보 유출",
    "category": "보험",
@@ -1228,6 +1220,31 @@
    "topic": "보험료 미납",
    "category": "보험",
    "from": "2026-12-27-185434-insurance-news"
+  },
+  {
+   "topic": "공공재개발",
+   "category": "부동산",
+   "from": "2026-12-28-realestate"
+  },
+  {
+   "topic": "스마트정보통신건물 예비인증",
+   "category": "부동산",
+   "from": "2026-12-28-realestate"
+  },
+  {
+   "topic": "K-ICS",
+   "category": "보험",
+   "from": "2026-12-28-insurance"
+  },
+  {
+   "topic": "지수형 기후보험",
+   "category": "보험",
+   "from": "2026-12-28-insurance"
+  },
+  {
+   "topic": "비급여",
+   "category": "보험",
+   "from": "2026-12-28-103001-insurance-news"
   }
  ]
 }
