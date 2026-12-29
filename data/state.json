@@ -208,24 +208,12 @@
   "분양전환",
   "임대보증금",
   "특별약관",
-  "과실비율"
+  "과실비율",
+  "프로젝트파이낸싱",
+  "배타적사용권",
+  "보험계약법"
  ],
  "queue": [
-  {
-   "topic": "프로젝트파이낸싱",
-   "category": "부동산",
-   "from": "2026-12-03-realestate"
-  },
-  {
-   "topic": "배타적 사용권",
-   "category": "보험",
-   "from": "2026-12-03-insurance"
-  },
-  {
-   "topic": "보험계약법",
-   "category": "보험",
-   "from": "2026-12-03-insurance"
-  },
   {
    "topic": "민간참여 공공분양",
    "category": "부동산",
@@ -1245,6 +1233,36 @@
    "topic": "지구단위계획수립지침",
    "category": "부동산",
    "from": "2026-12-29-114924-realestate-news"
+  },
+  {
+   "topic": "과납보험료",
+   "category": "보험",
+   "from": "2026-12-29-193126-insurance-news"
+  },
+  {
+   "topic": "휴면보험금",
+   "category": "보험",
+   "from": "2026-12-29-193126-insurance-news"
+  },
+  {
+   "topic": "매입임대사업자",
+   "category": "부동산",
+   "from": "2026-12-29-193153-realestate-news"
+  },
+  {
+   "topic": "양도소득세 중과 배제",
+   "category": "부동산",
+   "from": "2026-12-29-193153-realestate-news"
+  },
+  {
+   "topic": "분양주택",
+   "category": "부동산",
+   "from": "2026-12-29-193218-realestate-news"
+  },
+  {
+   "topic": "분양대행자 법정교육",
+   "category": "부동산",
+   "from": "2026-12-29-193218-realestate-news"
   }
  ]
 }
