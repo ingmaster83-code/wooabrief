@@ -211,19 +211,11 @@
   "과실비율",
   "프로젝트파이낸싱",
   "배타적사용권",
-  "보험계약법"
+  "보험계약법",
+  "민간참여공공분양",
+  "미등기거래"
  ],
  "queue": [
-  {
-   "topic": "민간참여 공공분양",
-   "category": "부동산",
-   "from": "2026-12-03-130845-realestate-news"
-  },
-  {
-   "topic": "미등기거래",
-   "category": "부동산",
-   "from": "2026-12-03-130927-realestate-news"
-  },
   {
    "topic": "주택화재보험",
    "category": "보험",
@@ -1263,6 +1255,16 @@
    "topic": "분양대행자 법정교육",
    "category": "부동산",
    "from": "2026-12-29-193218-realestate-news"
+  },
+  {
+   "topic": "예금자보호제도",
+   "category": "보험",
+   "from": "2026-12-30-insurance"
+  },
+  {
+   "topic": "도심블록형 기본주택",
+   "category": "부동산",
+   "from": "2026-12-30-091056-realestate-news"
   }
  ]
 }
