@@ -1,5 +1,5 @@
 {
- "lastKind": "guide",
+ "lastKind": "news",
  "done": [
   "전세보증금반환보증",
   "연금보험",
@@ -216,14 +216,10 @@
   "미등기거래",
   "주택화재보험",
   "신탁",
-  "소유권이전조건부전세대출"
+  "소유권이전조건부전세대출",
+  "미분양관리지역"
  ],
  "queue": [
-  {
-   "topic": "미분양관리지역",
-   "category": "부동산",
-   "from": "2026-12-04-142848-realestate-news"
-  },
   {
    "topic": "중도금 집단대출",
    "category": "부동산",
@@ -1258,6 +1254,21 @@
    "topic": "준공후 미분양",
    "category": "부동산",
    "from": "2026-12-30-160113-realestate-news"
+  },
+  {
+   "topic": "지분적립형 분양주택",
+   "category": "부동산",
+   "from": "2026-12-30-235931-realestate-news"
+  },
+  {
+   "topic": "가로주택정비사업",
+   "category": "부동산",
+   "from": "2026-12-30-235931-realestate-news"
+  },
+  {
+   "topic": "양육특화주택",
+   "category": "부동산",
+   "from": "2026-12-30-235955-realestate-news"
   }
  ]
 }
