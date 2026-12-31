@@ -218,19 +218,11 @@
   "신탁",
   "소유권이전조건부전세대출",
   "미분양관리지역",
-  "중도금집단대출"
+  "중도금집단대출",
+  "즉시연금보험",
+  "퇴직연금디폴트옵션"
  ],
  "queue": [
-  {
-   "topic": "즉시연금보험",
-   "category": "보험",
-   "from": "2026-12-04-230401-insurance-news"
-  },
-  {
-   "topic": "퇴직연금 디폴트옵션",
-   "category": "보험",
-   "from": "2026-12-04-230401-insurance-news"
-  },
   {
    "topic": "상생기금",
    "category": "보험",
@@ -1265,6 +1257,41 @@
    "topic": "양육특화주택",
    "category": "부동산",
    "from": "2026-12-30-235955-realestate-news"
+  },
+  {
+   "topic": "소규모주택정비사업",
+   "category": "부동산",
+   "from": "2026-12-31-realestate"
+  },
+  {
+   "topic": "산재보험",
+   "category": "보험",
+   "from": "2026-12-31-insurance"
+  },
+  {
+   "topic": "모기지보험",
+   "category": "보험",
+   "from": "2026-12-31-insurance"
+  },
+  {
+   "topic": "근로장려금",
+   "category": "부동산",
+   "from": "2026-12-31-105121-realestate-news"
+  },
+  {
+   "topic": "지역난방",
+   "category": "부동산",
+   "from": "2026-12-31-105203-realestate-news"
+  },
+  {
+   "topic": "악성 미분양",
+   "category": "부동산",
+   "from": "2026-12-31-105203-realestate-news"
+  },
+  {
+   "topic": "관리비",
+   "category": "부동산",
+   "from": "2026-12-31-105203-realestate-news"
   }
  ]
 }
