@@ -220,24 +220,12 @@
   "미분양관리지역",
   "중도금집단대출",
   "즉시연금보험",
-  "퇴직연금디폴트옵션"
+  "퇴직연금디폴트옵션",
+  "상생기금",
+  "진단비",
+  "자동차손해배상진흥원"
  ],
  "queue": [
-  {
-   "topic": "상생기금",
-   "category": "보험",
-   "from": "2026-12-04-230401-insurance-news"
-  },
-  {
-   "topic": "진단비",
-   "category": "보험",
-   "from": "2026-12-04-230443-insurance-news"
-  },
-  {
-   "topic": "자동차손해배상진흥원",
-   "category": "보험",
-   "from": "2026-12-05-insurance"
-  },
   {
    "topic": "증권시장안정펀드",
    "category": "보험",
@@ -1292,6 +1280,21 @@
    "topic": "관리비",
    "category": "부동산",
    "from": "2026-12-31-105203-realestate-news"
+  },
+  {
+   "topic": "공공분양주택",
+   "category": "부동산",
+   "from": "2026-12-31-180028-realestate-news"
+  },
+  {
+   "topic": "연금저축보험",
+   "category": "보험",
+   "from": "2026-12-31-180125-insurance-news"
+  },
+  {
+   "topic": "퇴직연금보험",
+   "category": "보험",
+   "from": "2026-12-31-180125-insurance-news"
   }
  ]
 }
