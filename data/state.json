@@ -224,24 +224,12 @@
   "상생기금",
   "진단비",
   "자동차손해배상진흥원",
-  "증권시장안정펀드"
+  "증권시장안정펀드",
+  "화재배상책임보장",
+  "입주",
+  "하우징갤러리"
  ],
  "queue": [
-  {
-   "topic": "화재배상책임보장",
-   "category": "보험",
-   "from": "2026-12-05-insurance"
-  },
-  {
-   "topic": "입주",
-   "category": "부동산",
-   "from": "2026-12-05-070654-realestate-news"
-  },
-  {
-   "topic": "하우징 갤러리",
-   "category": "부동산",
-   "from": "2026-12-05-070654-realestate-news"
-  },
   {
    "topic": "자기부담률",
    "category": "보험",
@@ -1306,6 +1294,16 @@
    "topic": "가계대출",
    "category": "부동산",
    "from": "2027-01-01-074747-realestate-news"
+  },
+  {
+   "topic": "지분형 주택",
+   "category": "부동산",
+   "from": "2027-01-01-123358-realestate-news"
+  },
+  {
+   "topic": "대장홍대선",
+   "category": "부동산",
+   "from": "2027-01-01-123358-realestate-news"
   }
  ]
 }
