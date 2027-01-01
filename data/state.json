@@ -227,24 +227,12 @@
   "증권시장안정펀드",
   "화재배상책임보장",
   "입주",
-  "하우징갤러리"
+  "하우징갤러리",
+  "자기부담률",
+  "자산관리수수료",
+  "계좌전환서비스"
  ],
  "queue": [
-  {
-   "topic": "자기부담률",
-   "category": "보험",
-   "from": "2026-12-05-124500-insurance-news"
-  },
-  {
-   "topic": "자산관리 수수료",
-   "category": "보험",
-   "from": "2026-12-05-124534-insurance-news"
-  },
-  {
-   "topic": "계좌전환서비스",
-   "category": "보험",
-   "from": "2026-12-05-124534-insurance-news"
-  },
   {
    "topic": "정비구역 지정",
    "category": "부동산",
@@ -1304,6 +1292,31 @@
    "topic": "대장홍대선",
    "category": "부동산",
    "from": "2027-01-01-123358-realestate-news"
+  },
+  {
+   "topic": "분할납부제",
+   "category": "부동산",
+   "from": "2027-01-01-211547-realestate-news"
+  },
+  {
+   "topic": "청년특화주택",
+   "category": "부동산",
+   "from": "2027-01-01-211611-realestate-news"
+  },
+  {
+   "topic": "특화주택 공모사업",
+   "category": "부동산",
+   "from": "2027-01-01-211611-realestate-news"
+  },
+  {
+   "topic": "출자금",
+   "category": "부동산",
+   "from": "2027-01-01-211634-realestate-news"
+  },
+  {
+   "topic": "상호금융기관",
+   "category": "부동산",
+   "from": "2027-01-01-211634-realestate-news"
   }
  ]
 }
